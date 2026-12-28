@@ -1,8 +1,16 @@
 # 📈 Stock Price Prediction AI
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Framework-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Framework-Streamlit-FF4B4B?style=for-the-badge\&logo=streamlit\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/API-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white](https://img.shields.io/badge/API-FastAPI-009688?style=for-the-badge\&logo=fastapi\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green?style=for-the-badge" alt="Machine Learning"/>
+  <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/API-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Status"/>
+</p>
 
-\<p align="center">   \<b>An AI-powered stock market prediction and analysis application built using Python, Machine Learning, FastAPI, and Streamlit.\</b> \</p>
+<p align="center">
+  <b>An AI-powered stock market prediction and analysis application built using Python, Machine Learning, FastAPI, and Streamlit.</b>
+</p>
 
 ---
 
@@ -10,7 +18,7 @@
 
 Stock Price Prediction AI is a machine learning-based application designed to analyze historical stock market data and predict stock prices using a trained Random Forest Regression model.
 
-The application combines a Streamlit interactive dashboard with a FastAPI backend to provide a convenient interface for exploring stock market trends and generating predictions.
+The application combines an interactive Streamlit dashboard with a FastAPI backend to provide a convenient interface for exploring stock market trends and generating predictions.
 
 ## ✨ Key Features
 
@@ -29,35 +37,30 @@ The application combines a Streamlit interactive dashboard with a FastAPI backen
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming Language
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+  <img src="https://img.shields.io/badge/NumPy-Data%20Processing-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="50" alt="Python"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-Backend-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Streamlit-Dashboard-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+  <img src="https://img.shields.io/badge/Plotly-Visualization-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly"/>
+</p>
 
-### 🤖 Machine Learning & Data Science
+<p align="center">
+  <img src="https://img.shields.io/badge/Matplotlib-Visualization-11557C?style=for-the-badge" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Seaborn-Analytics-4C72B0?style=for-the-badge" alt="Seaborn"/>
+  <img src="https://img.shields.io/badge/Joblib-Model%20Serialization-3776AB?style=for-the-badge" alt="Joblib"/>
+</p>
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=sklearn,numpy,pandas](https://skillicons.dev/icons?i=sklearn,numpy,pandas)" height="50" alt="Machine learning and data science"/>
-\</p>
-
-### ⚙️ Backend & API
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=fastapi,postman](https://skillicons.dev/icons?i=fastapi,postman)" height="50" alt="FastAPI and Postman"/>
-\</p>
-
-### 📊 Data Visualization & Dashboard
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=streamlit,plotly,matplotlib](https://skillicons.dev/icons?i=streamlit,plotly,matplotlib)" height="50" alt="Streamlit, Plotly and Matplotlib"/>
-\</p>
-
-### 🔧 Development Tools
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,git,github](https://skillicons.dev/icons?i=vscode,git,github)" height="50" alt="VS Code, Git and GitHub"/>
-\</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-Version%20Control-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-Code%20Hosting-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/Postman-API%20Testing-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+</p>
 
 ### 🧠 Machine Learning Model
 
@@ -159,27 +162,19 @@ python -m pip install -r requirements.txt
 python -m uvicorn backend.app:app --reload --port 8000
 ```
 
-Backend URL:
+Backend URL: `http://127.0.0.1:8000`
 
-`http://127.0.0.1:8000`
-
-Swagger API Documentation:
-
-`http://127.0.0.1:8000/docs`
+Swagger API Documentation: `http://127.0.0.1:8000/docs`
 
 ### 6️⃣ Start the Streamlit Dashboard
 
 Open another PowerShell terminal, navigate to the project directory, and activate the virtual environment.
 
-Run:
-
 ```bash
 python -m streamlit run src/app.py
 ```
 
-Dashboard URL:
-
-`http://localhost:8501`
+Dashboard URL: `http://localhost:8501`
 
 ---
 
@@ -197,13 +192,11 @@ Dashboard URL:
 
 ## 🔌 API Documentation
 
-The application uses FastAPI to expose prediction endpoints.
-
-| Component           | URL                          |
-| ------------------- | ---------------------------- |
-| Backend             | `http://127.0.0.1:8000`      |
-| Swagger UI          | `http://127.0.0.1:8000/docs` |
-| Streamlit Dashboard | `http://localhost:8501`      |
+| Component | URL |
+|---|---|
+| Backend | `http://127.0.0.1:8000` |
+| Swagger UI | `http://127.0.0.1:8000/docs` |
+| Streamlit Dashboard | `http://localhost:8501` |
 
 Use Swagger UI to explore and test the available API endpoints.
 
@@ -211,9 +204,7 @@ Use Swagger UI to explore and test the available API endpoints.
 
 ## 📸 Application Screenshots
 
-Add screenshots of your actual application in a `screenshots` folder.
-
-Example:
+Add actual application screenshots inside a `screenshots` folder.
 
 ```markdown
 ![Stock Prediction Dashboard](screenshots/dashboard.png)
@@ -248,11 +239,11 @@ Example:
 
 🎓 B.Tech Student | AI & Machine Learning Enthusiast | Software Developer
 
-\<p>
-&#x20; \<a href="[https://github.com/Iamshivk08](https://github.com/Iamshivk08)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Iamshivk08-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Iamshivk08-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-\</p>
+<p align="center">
+  <a href="https://github.com/Iamshivk08">
+    <img src="https://img.shields.io/badge/GitHub-Iamshivk08-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile"/>
+  </a>
+</p>
 
 ---
 
@@ -260,12 +251,10 @@ Example:
 
 This project is developed for educational and research purposes. Stock market predictions are estimates and are not guaranteed to reflect actual market performance. This application should not be used as the sole basis for financial or investment decisions.
 
----
+<p align="center">
+  ⭐ If you find this project interesting, consider giving it a star!
+</p>
 
-\<p align="center">
-&#x20; ⭐ If you find this project interesting, consider giving it a star!
-\</p>
-
-\<p align="center">
-&#x20; \<b>Built with Python, Machine Learning and AI.\</b>
-\</p>
+<p align="center">
+  <b>Built with Python, Machine Learning and AI.</b>
+</p>
