@@ -1,36 +1,107 @@
 # 📈 Stock Price Prediction AI
 
-An AI-powered Stock Price Prediction application that uses Machine Learning to analyze historical stock market data and generate stock price predictions through an interactive dashboard.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.10-blue?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
+  <img src="https://img.shields.io/badge/API-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <b>An AI-powered stock market prediction and analysis application built using Python, Machine Learning, FastAPI, and Streamlit.</b>
+</p>
+
+---
 
 ## 🚀 Project Overview
 
-Stock Price Prediction AI combines machine learning, data analysis, and interactive visualization to help users explore historical stock trends and forecast potential future prices.
+Stock Price Prediction AI is a machine learning-based application designed to analyze historical stock market data and predict stock prices using a trained Random Forest Regression model.
 
-The application provides a user-friendly Streamlit dashboard and a FastAPI backend for prediction services.
+The application combines a Streamlit interactive dashboard with a FastAPI backend to provide a convenient interface for exploring stock market trends and generating predictions.
 
 ## ✨ Key Features
 
-- 📊 Interactive stock market dashboard.
 - 🤖 Machine Learning-based stock price prediction.
 - 🌲 Random Forest Regression model.
+- 📊 Interactive stock market dashboard.
 - 📈 Historical stock data analysis.
-- 📉 Data visualization and trend exploration.
-- 🔌 FastAPI-based prediction API.
-- 📚 API documentation through Swagger UI.
-- 🖥️ Streamlit web interface.
+- 📉 Stock trend visualization.
+- ⚡ FastAPI backend integration.
+- 🔗 REST API-based prediction services.
+- 📚 Interactive Swagger API documentation.
+- 📦 Pre-trained ML model integration.
+- 🖥️ User-friendly Streamlit interface.
 
-## 🛠️ Technology Stack
+---
 
-| Category | Technologies |
-|---|---|
-| Programming | Python |
-| Machine Learning | Scikit-learn |
-| Model | Random Forest Regressor |
-| Data Processing | Pandas, NumPy |
-| Backend | FastAPI |
-| Frontend | Streamlit |
-| Visualization | Plotly, Matplotlib, Seaborn |
-| API Server | Uvicorn |
+## 🛠️ Tech Stack
+
+### 💻 Programming Language
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python" height="50" alt="Python"/>
+</p>
+
+### 🤖 Machine Learning & Data Science
+
+<p>
+  <img src="https://skillicons.dev/icons?i=sklearn,numpy,pandas" height="50" alt="Machine learning and data science"/>
+</p>
+
+### ⚙️ Backend & API
+
+<p>
+  <img src="https://skillicons.dev/icons?i=fastapi,postman" height="50" alt="FastAPI and Postman"/>
+</p>
+
+### 📊 Data Visualization & Dashboard
+
+<p>
+  <img src="https://skillicons.dev/icons?i=streamlit,plotly,matplotlib" height="50" alt="Streamlit, Plotly and Matplotlib"/>
+</p>
+
+### 🔧 Development Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vscode,git,github" height="50" alt="VS Code, Git and GitHub"/>
+</p>
+
+### 🧠 Machine Learning Model
+
+- Random Forest Regressor
+- Scikit-learn
+- Joblib – Model Serialization
+
+### 📦 Python Libraries
+
+`Pandas` · `NumPy` · `Scikit-learn` · `Plotly` · `Matplotlib` · `Seaborn` · `YFinance` · `Statsmodels` · `Joblib` · `Requests`
+
+---
+
+## 🏗️ Project Architecture
+
+```text
+                 STOCK PRICE PREDICTION AI
+                           |
+             +-------------+-------------+
+             |                           |
+       Streamlit UI                 FastAPI Backend
+             |                           |
+       User Interface             Prediction API
+             |                           |
+             +-------------+-------------+
+                           |
+                  Trained ML Model
+                           |
+                 Random Forest Model
+                           |
+                 Prediction Results
+                           |
+                 Dashboard Display
+```
+
+---
 
 ## 📂 Project Structure
 
@@ -40,6 +111,7 @@ stock-price-prediction-ai/
 ├── backend/
 │   ├── app.py
 │   ├── routes/
+│   │   └── prediction.py
 │   ├── models/
 │   │   └── stock_price_model.pkl
 │   └── requirements.txt
@@ -49,6 +121,7 @@ stock-price-prediction-ai/
 │   └── model_training.py
 │
 ├── dataset/
+│
 ├── requirements.txt
 ├── .gitignore
 ├── run_api.bat
@@ -56,22 +129,24 @@ stock-price-prediction-ai/
 └── README.md
 ```
 
-## ⚙️ Installation and Setup
+---
 
-### 1. Clone the repository
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the Repository
 
 ```bash
 git clone https://github.com/Iamshivk08/stock-price-prediction-ai.git
 cd stock-price-prediction-ai
 ```
 
-### 2. Create a virtual environment
+### 2️⃣ Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 3. Activate the environment
+### 3️⃣ Activate Virtual Environment
 
 **Windows PowerShell:**
 
@@ -79,13 +154,14 @@ python -m venv .venv
 .\.venv\Scripts\Activate.ps1
 ```
 
-### 4. Install dependencies
+### 4️⃣ Install Dependencies
 
 ```bash
+python -m pip install --upgrade pip
 python -m pip install -r requirements.txt
 ```
 
-### 5. Start the FastAPI backend
+### 5️⃣ Start the FastAPI Backend
 
 ```bash
 python -m uvicorn backend.app:app --reload --port 8000
@@ -93,15 +169,17 @@ python -m uvicorn backend.app:app --reload --port 8000
 
 Backend URL:
 
-http://127.0.0.1:8000
+`http://127.0.0.1:8000`
 
 Swagger API Documentation:
 
-http://127.0.0.1:8000/docs
+`http://127.0.0.1:8000/docs`
 
-### 6. Start the Streamlit dashboard
+### 6️⃣ Start the Streamlit Dashboard
 
-Open another terminal, activate the virtual environment, and run:
+Open another PowerShell terminal, navigate to the project directory, and activate the virtual environment.
+
+Run:
 
 ```bash
 python -m streamlit run src/app.py
@@ -109,61 +187,93 @@ python -m streamlit run src/app.py
 
 Dashboard URL:
 
-http://localhost:8501
+`http://localhost:8501`
 
-## 🧠 Machine Learning Model
+---
 
-The project uses a Random Forest Regressor to learn patterns from historical stock market data and generate predictions.
+## 🧠 Machine Learning Workflow
 
-The existing trained model is stored as:
+1. Collect historical stock market data.
+2. Load and preprocess the dataset.
+3. Prepare the features for model training.
+4. Train or load the Random Forest Regression model.
+5. Generate predictions using the trained model.
+6. Process prediction requests through FastAPI.
+7. Display results through the Streamlit dashboard.
 
-```text
-backend/models/stock_price_model.pkl
-```
+---
 
-The model is loaded by the backend for prediction requests.
+## 🔌 API Documentation
 
-## 🔗 API Documentation
+The application uses FastAPI to expose prediction endpoints.
 
-FastAPI provides interactive API documentation through Swagger UI.
+| Component | URL |
+|---|---|
+| Backend | `http://127.0.0.1:8000` |
+| Swagger UI | `http://127.0.0.1:8000/docs` |
+| Streamlit Dashboard | `http://localhost:8501` |
 
-- API Base URL: `http://127.0.0.1:8000`
-- Swagger UI: `http://127.0.0.1:8000/docs`
+Use Swagger UI to explore and test the available API endpoints.
 
-## 📸 Application Preview
+---
 
-Add your actual dashboard screenshots here after uploading them to the repository.
+## 📸 Application Screenshots
+
+Add screenshots of your actual application in a `screenshots` folder.
+
+Example:
 
 ```markdown
-![Dashboard](screenshots/dashboard.png)
+![Stock Prediction Dashboard](screenshots/dashboard.png)
 ```
+
+---
 
 ## 🎯 Project Objectives
 
-- Explore historical stock market data.
 - Apply machine learning to stock price forecasting.
-- Visualize stock trends interactively.
-- Build an integrated ML application with a web dashboard and API.
+- Analyze historical financial data.
+- Build an interactive stock analysis dashboard.
+- Integrate a trained ML model with a REST API.
+- Demonstrate practical machine learning application development.
 
-## 🔮 Future Improvements
+---
+
+## 🔮 Future Enhancements
 
 - Real-time stock market data integration.
 - Support for multiple stock symbols.
-- Additional machine learning models.
+- Additional machine learning algorithms.
 - Model performance comparison.
-- Improved prediction evaluation and reporting.
-- Cloud deployment.
+- Improved prediction evaluation.
+- Cloud deployment and production API integration.
+
+---
 
 ## 👨‍💻 Author
 
 **Bala Siva**
 
-- GitHub: [@Iamshivk08](https://github.com/Iamshivk08)
+🎓 B.Tech Student | AI & Machine Learning Enthusiast | Software Developer
 
-## 📄 Disclaimer
-
-This project is developed for educational and research purposes. Stock market predictions are estimates and should not be considered financial advice or guaranteed investment recommendations.
+<p>
+  <a href="https://github.com/Iamshivk08">
+    <img src="https://img.shields.io/badge/GitHub-Iamshivk08-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
 
 ---
 
-⭐ If you find this project useful, consider giving it a star!
+## ⚠️ Disclaimer
+
+This project is developed for educational and research purposes. Stock market predictions are estimates and are not guaranteed to reflect actual market performance. This application should not be used as the sole basis for financial or investment decisions.
+
+---
+
+<p align="center">
+  ⭐ If you find this project interesting, consider giving it a star!
+</p>
+
+<p align="center">
+  <b>Built with Python, Machine Learning and AI.</b>
+</p>
