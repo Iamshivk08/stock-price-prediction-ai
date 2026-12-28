@@ -1,147 +1,169 @@
-# Stock Price Prediction AI
+# 📈 Stock Price Prediction AI
 
-A machine-learning stock closing-price prediction application built around the original project files and UI. The project includes a Streamlit dashboard, FastAPI prediction service, trained Random Forest model, historical CSV dataset, model-training/evaluation scripts, and an exploratory notebook.
+An AI-powered Stock Price Prediction application that uses Machine Learning to analyze historical stock market data and generate stock price predictions through an interactive dashboard.
 
-## Architecture
+## 🚀 Project Overview
 
-- **Streamlit frontend:** `src/app.py` — original multi-page dark dashboard (Dashboard, Analytics, Batch Prediction, History, About).
-- **FastAPI backend:** `backend/app.py` — health endpoints and `/predict/` REST endpoint.
-- **ML inference:** `backend/services/predictor.py` — loads the saved Random Forest model from `backend/models/stock_price_model.pkl`.
-- **Dataset:** `dataset/stock_data.csv`.
-- **Training:** `src/model_training.py`.
-- **Evaluation:** `src/model_evaluation.py`.
-- **Notebook:** `notebooks/exploratory_analysis.ipynb`.
+Stock Price Prediction AI combines machine learning, data analysis, and interactive visualization to help users explore historical stock trends and forecast potential future prices.
 
-## Project structure
+The application provides a user-friendly Streamlit dashboard and a FastAPI backend for prediction services.
+
+## ✨ Key Features
+
+- 📊 Interactive stock market dashboard.
+- 🤖 Machine Learning-based stock price prediction.
+- 🌲 Random Forest Regression model.
+- 📈 Historical stock data analysis.
+- 📉 Data visualization and trend exploration.
+- 🔌 FastAPI-based prediction API.
+- 📚 API documentation through Swagger UI.
+- 🖥️ Streamlit web interface.
+
+## 🛠️ Technology Stack
+
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Machine Learning | Scikit-learn |
+| Model | Random Forest Regressor |
+| Data Processing | Pandas, NumPy |
+| Backend | FastAPI |
+| Frontend | Streamlit |
+| Visualization | Plotly, Matplotlib, Seaborn |
+| API Server | Uvicorn |
+
+## 📂 Project Structure
 
 ```text
 stock-price-prediction-ai/
-├── api/
-│   └── index.py
+│
 ├── backend/
 │   ├── app.py
-│   ├── requirements.txt
-│   ├── models/stock_price_model.pkl
-│   ├── routes/prediction.py
-│   ├── schemas/prediction_schema.py
-│   └── services/predictor.py
-├── dataset/
-│   ├── stock_data.csv
-│   └── README.md
-├── models/
-│   ├── stock_price_model.pkl
-│   └── README.md
-├── notebooks/
-│   └── exploratory_analysis.ipynb
+│   ├── routes/
+│   ├── models/
+│   │   └── stock_price_model.pkl
+│   └── requirements.txt
+│
 ├── src/
 │   ├── app.py
-│   ├── data_preprocessing.py
-│   ├── model_training.py
-│   ├── model_evaluation.py
-│   ├── predict.py
-│   ├── style.css
-│   └── utils.py
+│   └── model_training.py
+│
+├── dataset/
 ├── requirements.txt
+├── .gitignore
 ├── run_api.bat
 ├── run_dashboard.bat
-└── vercel.json
+└── README.md
 ```
 
-## Windows setup
+## ⚙️ Installation and Setup
 
-Use Python 3.12 (recommended for the pinned scikit-learn model compatibility). Open CMD in this project directory:
+### 1. Clone the repository
 
-```bat
-py -3.12 -m venv .venv
-.venv\Scripts\activate
-python -m pip install --upgrade pip
-pip install -r requirements.txt
+```bash
+git clone https://github.com/Iamshivk08/stock-price-prediction-ai.git
+cd stock-price-prediction-ai
 ```
 
-### Start the application
+### 2. Create a virtual environment
 
-Open **two CMD windows**, both in the project directory, and activate `.venv` in each.
-
-**Terminal 1 — FastAPI:**
-
-```bat
-.venv\Scripts\activate
-python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000 --reload
+```bash
+python -m venv .venv
 ```
 
-API docs: http://127.0.0.1:8000/docs  
-Health check: http://127.0.0.1:8000/health
+### 3. Activate the environment
 
-**Terminal 2 — Streamlit:**
+**Windows PowerShell:**
 
-```bat
-.venv\Scripts\activate
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### 4. Install dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 5. Start the FastAPI backend
+
+```bash
+python -m uvicorn backend.app:app --reload --port 8000
+```
+
+Backend URL:
+
+http://127.0.0.1:8000
+
+Swagger API Documentation:
+
+http://127.0.0.1:8000/docs
+
+### 6. Start the Streamlit dashboard
+
+Open another terminal, activate the virtual environment, and run:
+
+```bash
 python -m streamlit run src/app.py
 ```
 
-Dashboard: http://localhost:8501
+Dashboard URL:
 
-You can also use `run_api.bat` and `run_dashboard.bat` after installing dependencies.
+http://localhost:8501
 
-## API example
+## 🧠 Machine Learning Model
 
-`POST http://127.0.0.1:8000/predict/`
+The project uses a Random Forest Regressor to learn patterns from historical stock market data and generate predictions.
 
-```json
-{
-  "open": 100.34,
-  "high": 103.90,
-  "low": 98.85,
-  "volume": 2143892
-}
+The existing trained model is stored as:
+
+```text
+backend/models/stock_price_model.pkl
 ```
 
-Response:
+The model is loaded by the backend for prediction requests.
 
-```json
-{
-  "prediction": 101.23,
-  "algorithm": "Random Forest Regressor"
-}
+## 🔗 API Documentation
+
+FastAPI provides interactive API documentation through Swagger UI.
+
+- API Base URL: `http://127.0.0.1:8000`
+- Swagger UI: `http://127.0.0.1:8000/docs`
+
+## 📸 Application Preview
+
+Add your actual dashboard screenshots here after uploading them to the repository.
+
+```markdown
+![Dashboard](screenshots/dashboard.png)
 ```
 
-The numeric response above is illustrative; the actual output comes from the included model.
+## 🎯 Project Objectives
 
-## Retrain the model
+- Explore historical stock market data.
+- Apply machine learning to stock price forecasting.
+- Visualize stock trends interactively.
+- Build an integrated ML application with a web dashboard and API.
 
-The training script reads `dataset/stock_data.csv` and saves the model to `backend/models/stock_price_model.pkl`:
+## 🔮 Future Improvements
 
-```bat
-.venv\Scripts\activate
-python src\model_training.py
-```
+- Real-time stock market data integration.
+- Support for multiple stock symbols.
+- Additional machine learning models.
+- Model performance comparison.
+- Improved prediction evaluation and reporting.
+- Cloud deployment.
 
-The existing saved model is retained; retraining overwrites the backend model file.
+## 👨‍💻 Author
 
-## GitHub
+**Bala Siva**
 
-Create an empty GitHub repository, then from this project directory run:
+- GitHub: [@Iamshivk08](https://github.com/Iamshivk08)
 
-```bat
-git init
-git add .
-git commit -m "Repair and document Stock Price Prediction AI"
-git branch -M main
-git remote add origin https://github.com/Iamshivk08/stock-price-prediction-ai.git
-git push -u origin main
-```
+## 📄 Disclaimer
 
-If `origin` already exists:
+This project is developed for educational and research purposes. Stock market predictions are estimates and should not be considered financial advice or guaranteed investment recommendations.
 
-```bat
-git remote set-url origin https://github.com/Iamshivk08/stock-price-prediction-ai.git
-git push -u origin main
-```
+---
 
-## Notes and limitations
-
-- The API fix aligns the route import with the actual `predict_stock_price` function in the existing predictor service.
-- The dashboard API base URL defaults to `http://127.0.0.1:8000`; it can be overridden with the `STOCK_API_URL` environment variable.
-- The existing trained model uses four input features: Open, High, Low, and Volume. The app predicts Close from those supplied values.
-- The training script now reads the supplied comma-separated CSV correctly.
-- Stock prices are uncertain. Historical model performance does not guarantee future results. This project is for education and demonstration, not a trading recommendation or financial advice.
+⭐ If you find this project useful, consider giving it a star!
