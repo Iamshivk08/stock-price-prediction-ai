@@ -1,0 +1,8 @@
+/* Additional stylesheet for Stock Price Prediction AI.
+   Main dashboard styling is safely injected by app.py.
+*/
+
+.stApp {
+    font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont,
+        "Segoe UI", sans-serif;
+}
