@@ -1,13 +1,12 @@
 
 # 📈 Stock Price Prediction AI
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-Random%20Forest-green?style=for-the-badge" alt="Machine Learning"/>
-  <img src="https://img.shields.io/badge/Framework-Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/API-FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" alt="Status"/>
-</p>
+![Stock Price Prediction AI](https://img.shields.io/badge/Project-Stock%20Price%20Prediction%20AI-blue)
+![Machine Learning](https://img.shields.io/badge/ML-Scikit--learn-orange)
+![Deep Learning](https://img.shields.io/badge/Deep%20Learning-TensorFlow%20%7C%20Keras-red)
+![Frontend](https://img.shields.io/badge/Framework-Streamlit-FF4B4B)
+![Data Analysis](https://img.shields.io/badge/Data-Pandas%20%7C%20NumPy-green)
+![Visualization](https://img.shields.io/badge/Visualization-Matplotlib%20%7C%20Plotly-blueviolet)
 
 <p align="center">
   <b>An AI-powered stock market prediction and analysis application built using Python, Machine Learning, FastAPI, and Streamlit.</b>
